@@ -2,11 +2,14 @@
 
 > Auto-synced from Supabase · Updated daily via GitHub Actions
 
-**34 Articles**
+**35 Articles**
 
 ---
 <div align='center'>
 
+  <a href='articles/ai-for-them-not-for-us-that-is-how-anthropics-latest-decision-feels-to-me.md' style='text-decoration:none;'>
+    <img src='articles/cards/ai-for-them-not-for-us-that-is-how-anthropics-latest-decision-feels-to-me.svg' width='320' alt='AI for them, not for us. That is how Anthropic&#x27;s latest decision feels to me'>
+  </a>
   <a href='articles/-how-i-fixed-two-hidden-bugs-in-wreq-while-updating-my-search-engine.md' style='text-decoration:none;'>
     <img src='articles/cards/-how-i-fixed-two-hidden-bugs-in-wreq-while-updating-my-search-engine.svg' width='320' alt='# How I Fixed Two Hidden Bugs in wreq While Updating My Search Engine'>
   </a>
